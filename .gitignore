@@ -1,0 +1,25 @@
+# Local config and secrets
+config.json
+.env
+.env.*
+!.env.example
+
+# Runtime output
+cache/
+history/
+logs/
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

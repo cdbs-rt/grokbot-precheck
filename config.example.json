@@ -1,0 +1,95 @@
+{
+  "cache_dir": "./cache",
+  "timezone_offset_hours": 8,
+  "timezone_name": "Asia/Shanghai",
+  "user_agent": "grokbot-precheck/1.0 (local precheck)",
+  "llm": {
+    "chat_script": "./magpie_chat.py",
+    "model": ""
+  },
+  "history_roots": [
+    "./history/digest",
+    "./history/deals",
+    "./history/tutorials"
+  ],
+  "history_extra_files": [],
+  "x_harvest_dirs": [
+    "./history/digest/{day}/raw",
+    "./history/digest/{day}-review/raw"
+  ],
+  "bots": {
+    "digest": {
+      "name": "News Digest",
+      "needs_x": true,
+      "x_relevance": "tutorial_or_gap",
+      "aliases": ["news"]
+    },
+    "deals": {
+      "name": "Deals Tracker",
+      "needs_x": true,
+      "x_relevance": "freebies",
+      "aliases": ["perks", "free"]
+    },
+    "tutorials": {
+      "name": "Tutorials Digest",
+      "needs_x": true,
+      "x_relevance": "ai_howto",
+      "aliases": ["howto"]
+    }
+  },
+  "web_sources": [
+    {
+      "id": "openrouter_free_models",
+      "name": "OpenRouter free models",
+      "url": "https://openrouter.ai/api/v1/models",
+      "bots": ["deals"],
+      "kind": "openrouter_models"
+    }
+  ],
+  "hints": {
+    "freebies": [
+      "free",
+      "credit",
+      "free api",
+      "free credit",
+      ":free",
+      "trial",
+      "vps",
+      "domain",
+      "cloud credit",
+      "免费",
+      "额度",
+      "试用",
+      "不用绑卡",
+      "免绑卡"
+    ],
+    "ai_howto": [
+      "tutorial",
+      "howto",
+      "how to",
+      "guide",
+      "skill",
+      "agent",
+      "beginner",
+      "教程",
+      "怎么",
+      "上手",
+      "步骤",
+      "动手",
+      "零基础"
+    ],
+    "tutorial_or_gap": [
+      "tutorial",
+      "monetize",
+      "side hustle",
+      "affiliate",
+      "commission",
+      "ugc",
+      "教程",
+      "变现",
+      "赚钱",
+      "副业",
+      "佣金"
+    ]
+  }
+}
